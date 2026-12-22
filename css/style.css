@@ -2,7 +2,9 @@
     margin: 0;
     padding: 0;
 }
-
+html {
+    overscroll-behavior-y: none;
+}
 :root {
     --colore_azzurro: #4C9ED9;
     --colore_arancione: #E07A2D;
@@ -14,6 +16,7 @@
 
 body {
     background-color: var(--colore_verde);
+    font-family: 'Trebuchet MS', system-ui, sans-serif;
 }
 
 table {
@@ -54,7 +57,6 @@ header ul {
 }
 
 header a:hover {
- 
     text-decoration: underline;
 }
 h1 {
@@ -63,6 +65,7 @@ h1 {
 
 h2 {
     font-family:'Trebuchet MS';
+    text-transform: uppercase;
 }
 
 ul {
@@ -89,6 +92,59 @@ main h1 {
 main h2 {
     font-size: 34px;
     margin-bottom: 40px;
+}
+
+/* invio idee, bozze e articoli */
+form {
+    text-align: center;
+}
+
+#input_nome{
+    width: 96%;
+    min-width: 200px;
+}
+
+#input_cognome{
+    width: 96%;
+    min-width: 200px;
+}
+
+#input_classe {
+    width: 96%;
+    min-width: 200px;
+}
+
+#input_messaggi{
+    box-sizing: border-box;
+    field-sizing: content;
+    width: 96.5%;
+    min-width: 200px;
+    min-height: 300px;
+    margin-bottom: 50px;
+}
+
+#selettore {
+    width: 96%;
+    min-width: 200px;
+}
+
+form label {
+    display: block;
+    width: 96%;
+    min-width: 200px;
+    margin: 14px auto 6px auto;
+    text-align: left;
+}
+
+form select,
+form input,
+form textarea {
+    display: block;
+    margin: 0 auto;
+}
+
+button {
+    margin-bottom: 20px;
 }
 
 main p {
@@ -133,36 +189,7 @@ footer img:hover {
     display: none;
 }
 
-/* invio idee, bozze e articoli */
-form {
-    text-align: center;
-}
-
-#input_nome{
-    width: 96%;
-    min-width: 200px;
-}
-
-#input_cognome{
-    width: 96%;
-    min-width: 200px;
-}
-
-#input_classe {
-    width: 96%;
-    min-width: 200px;
-}
-
-#input_messaggi{
-    box-sizing: border-box;
-    field-sizing: content;
-    width: 96.5%;
-    min-width: 200px;
-    min-height: 300px;
-    margin-bottom: 50px;
-}
-
-/* questa qua sotto è una query NON TOCCARE! dice che sotto 700px di larghezza cambia in questo modo gli stili. */
+/* questa qua sotto è una query NON TOCCARE! dice che sotto 700px di larghezza cambia in questo modo gli stili.*/
 @media (max-width:700px){
 
     header {
