@@ -53,7 +53,7 @@ header h1 {
 header ul {
     display: flex;
     width: 100%;
-    margin:8px;
+    margin:8px 0;
 }
 
 header a:hover {
@@ -240,5 +240,85 @@ footer img:hover {
         inset: 0;
         background: rgba(0,0,0,.5);
         z-index: 999;
+    }
+}
+/* dimensioni telefono */
+@media (max-width: 480px) {
+
+    /* evita lo scroll orizzontale */
+    html, body {
+        overflow-x: hidden;
+    }
+
+    /* header più compatto */
+    header {
+        min-height: 80px;
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 30px;
+        margin: 0 0 0 10px;
+    }
+
+    .hamburger {
+        font-size: 32px;
+    }
+
+    /* menu laterale un po' più stretto */
+    #menu {
+        width: 220px;
+    }
+
+    /* titoli e testo */
+    main h1 {
+        font-size: 34px;
+        margin-bottom: 24px;
+    }
+
+    main h2 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    main p {
+        font-size: 16px;
+        line-height: 26px;
+        margin-right: 0;
+    }
+
+    main em {
+        font-size: 22px;
+    }
+
+    /* tabelle: niente larghezze fisse da desktop */
+    td,
+    td:first-child {
+        width: auto;
+        height: auto;
+    }
+
+    /* form */
+    #input_nome,
+    #input_cognome,
+    #input_classe,
+    #input_messaggi,
+    #selettore {
+        width: 100%;
+        min-width: 0;
+    }
+
+    form label {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* footer */
+    footer h1 {
+        font-size: 30px;
+    }
+
+    footer img {
+        width: 40px;
     }
 }
